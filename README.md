@@ -1,6 +1,6 @@
 # AlphaHeap C Library
 
-![AlphaHeap Logo](Assets/alphaheap_logo.jpg)
+![AlphaHeap Logo](Assets/alphaheap_logo2.jpeg)
 
 A lightweight C library designed to make dynamic memory allocation easier and safer, giving developers full control over custom error handling.
 
@@ -9,10 +9,11 @@ A lightweight C library designed to make dynamic memory allocation easier and sa
 - Flexible custom error handling (lets the developer define how and where errors are reported).
 - Clean separation of concerns with modular headers.
 
-## New Update - v1.1b
+## New Update - v1.2a
 - Modify test directory stracture and add README.md to test.
 - Update `test.c` test file.
-- Check out the [Usage Manual](Usage.md) to know more.
+- Add new Makefile for test files
+- Will be add a wiki for the library soon
 ---
 
 ## Project Structure
@@ -42,4 +43,5 @@ git clone https://github.com/ahmedtekouk/AlphaHeap.git
 ```
 2. Go to the project directory
 4. Now you can use the files `aheap.h` and `aheap.c` in your C project
-5. Check out the [Usage Tutorial](Usage.md) to learn how to use the library
+
+

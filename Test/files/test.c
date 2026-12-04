@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include "../src/aheap.h"
+#include "../../src/aheap.h"
 
 int main(void)
 {

@@ -43,5 +43,5 @@ git clone https://github.com/ahmedtekouk/AlphaHeap.git
 ```
 2. Go to the project directory
 4. Now you can use the files `aheap.h` and `aheap.c` in your C project
-
+- Check Out the new **[Wiki](https://github.com/ahmedtekouk/AlphaHeap/wiki)** of the library in the GitHub Repository to install the project and how to use it.
 
